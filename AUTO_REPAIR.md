@@ -1,5 +1,7 @@
 # Automatic playlist repair
 
+> This repair script/Action was made using Artificial Intelligence
+
 The `Repair playlist links` GitHub Actions workflow checks the remote MP3 links
 once a week. When a link has moved, `auto_repair.py` derives the source album
 page from the existing URL, finds the song by its exact normalized title, and
