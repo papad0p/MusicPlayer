@@ -144,7 +144,7 @@ function toggleLoop() {
 
     let bgColor = "";
     if (loopMode === 1) {
-        loopBtn.style.color = "#eee"; // autoplay
+        loopBtn.style.color = "red"; // autoplay
     } else if (loopMode === 2) {
         loopBtn.classList.add("repeat-loop");
         // bgColor = "#af69ee"; // repeat loop

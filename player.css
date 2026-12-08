@@ -181,18 +181,19 @@ body {
     max-width: var(--btn-size);
     cursor: pointer;
     transition: 0.2s;
-    border: 1px solid #eee;
-    background: linear-gradient(180deg, #eee,40%,  transparent);
-    box-shadow: 1px 1px 10px #777, inset 5px 5px 20px #eee;
-    font-size: var(--btn-font-size);
+    /* box-shadow: 1px 1px 10px #777, inset 5px 5px 20px #eee; */
+    background: transparent;
+    border: none;
+    font-size: calc(var(--btn-font-size)*1.8);
     text-align: center;
     display: grid;
     justify-content: center;
     align-content: center;
-    color: #333;
-
-
+    color: #eee;
+    
+    
 }
+
 
 .repeat-loop:before {
     content: "1";
@@ -252,7 +253,14 @@ body {
     /* background-color: #8f00ff; */
     box-shadow: inset 5px 5px 20px #eee;
     width: 100%;
+    color: #333;
+    border: 1px solid #eee;
     max-width: 30em;
+    box-shadow: 1px 1px 10px #777, inset 5px 5px 20px #eee;
+    font-size: calc(var(--btn-font-size)*1);
+    /* display: flex; */
+    align-self: center;
+    background: linear-gradient(180deg, #eee,40%,  transparent);
 }
 
 
@@ -361,8 +369,8 @@ body {
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    bottom: 0.8em;
-    font-size: 0.6em;
+    bottom: 2em;
+    font-size: 0.4em;
     font-weight: bold;
     line-height: 1;
 }
